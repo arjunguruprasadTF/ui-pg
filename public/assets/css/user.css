@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+/* User Styles */
+.user-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.user-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Custom styles for user list buttons */
+
+/* Style for the 'Create New User' button */
+.container .mt-3.text-end .btn-primary {
+    background-color: #3498db;
+    border-color: #3498db;
+    color: white;
+}
+
+.container .mt-3.text-end .btn-primary:hover {
+    background-color: #2980b9;
+    border-color: #2980b9;
+}
+
+/* Styles for the table action buttons (Edit and Delete) to precisely match client dashboard */
+.table tbody tr td a.btn.btn-sm.btn-success {
+    background-color: #4CAF50 !important;
+    border-color: #4CAF50 !important;
+    color: white !important;
+    padding: 6px 6px !important; /* Explicit padding for square icon button */
+    font-size: 12px !important; /* Match base font size */
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 5px !important; /* Add border radius */
+}
+
+.table tbody tr td a.btn.btn-success:hover {
+    background-color: #218838 !important;
+    border-color: #218838 !important;
+}
+
+.table tbody tr td a.btn.btn-sm.btn-danger {
+    background-color: #e74c3c !important;
+    border-color: #e74c3c !important;
+    color: white !important;
+    padding: 6px 6px !important; /* Explicit padding for square icon button */
+    font-size: 12px !important; /* Match base font size */
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+     border-radius: 5px !important; /* Add border radius */
+}
+
+.table tbody tr td a.btn.btn-danger:hover {
+    background-color: #c0392b !important;
+    border-color: #c0392b !important;
+}
+
+/* Ensure icon size within the small buttons */
+.table tbody tr td a.btn.btn-sm i {
+    font-size: 16px !important; /* Explicitly set icon size */
+    margin: 0 !important; /* Remove any default margin */
+}
+
+/* Style for Bootstrap's bg-primary class in user views to match the desired blue */
+.card-header.bg-primary {
+    background-color: #3498db !important;
+}
+
+/* Style for primary buttons in user forms to match the desired blue */
+.container .card-body .btn-primary {
+    background-color: #3498db !important;
+    border-color: #3498db !important;
+    color: white !important;
+}
+
+.container .card-body .btn-primary:hover {
+    background-color: #2980b9 !important;
+    border-color: #2980b9 !important;
+}

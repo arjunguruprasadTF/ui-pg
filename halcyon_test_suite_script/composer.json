@@ -1,0 +1,7 @@
+{
+    "require": {
+        "aws/aws-sdk-php": "^3.349",
+        "setasign/fpdi": "^2.6",
+        "setasign/fpdf": "^1.8"
+    }
+}
