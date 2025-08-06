@@ -1,0 +1,30 @@
+# Located at /xampp/htdocs/mortgage/.htaccess
+RewriteEngine On
+RewriteBase /doc-pro-ai-portal/
+Options -Indexes
+
+RewriteRule ^public/assets/ - [L]
+RewriteRule ^$ public/index.php [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule \.(css|js|png|jpg|jpeg|gif|ico|woff|woff2|ttf|svg|eot|otf|mp4|webp|avif)$ - [L,NC]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ public/index.php [L]
+
+# Allow all access
+#Order Allow,Deny
+#Allow from all
+# Prevent directory listing
+# Options -Indexes
+
+# Set base directory for the mortgage application
+#RewriteBase ./mortgage/
+
+# Ignore existing files and directories
+#RewriteCond %{REQUEST_FILENAME} !-f
+#RewriteCond %{REQUEST_FILENAME} !-d
+
+# Redirect all requests to index.php
+#RewriteCond %{REQUEST_FILENAME} !-f
+#RewriteCond %{REQUEST_FILENAME} !-d
+#RewriteRule ^(.*)$ public/index.php [L]
